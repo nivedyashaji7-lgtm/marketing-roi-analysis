@@ -62,7 +62,6 @@ marketing-roi-analysis/
 ├── global_ads_performance_dataset.csv
 ├── marketing_roi_analysis.sql
 ├── marketing_roi_dashboard.pbix
-├── marketing_roi_dashboard.pdf
 └── dashboard_overview.png
 ```
 
