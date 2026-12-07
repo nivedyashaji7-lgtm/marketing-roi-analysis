@@ -3,7 +3,7 @@
 ## Business Question
 **Which advertising platforms and campaign types give the best return on spend, and where is budget being wasted?**
 
-![Dashboard overview](images/dashboard_overview.png)
+![Dashboard overview](dashboard_overview.png)
 
 ## Key Findings
 - **TikTok gives the best return.** ROI of **662%**, against Meta 466% and Google 247%. TikTok also has the lowest cost per acquisition (21.67 vs 28.75 for Meta and 48.43 for Google).
@@ -59,15 +59,11 @@ MySQL (SQL analysis), Power BI (dashboard and DAX measures)
 ```
 marketing-roi-analysis/
 ├── README.md
-├── data/
-│   └── global_ads_performance_dataset.csv
-├── sql/
-│   └── marketing_roi_analysis.sql
-├── dashboard/
-│   ├── marketing_roi_dashboard.pbix
-│   └── marketing_roi_dashboard.pdf
-└── images/
-    └── dashboard_overview.png
+├── global_ads_performance_dataset.csv
+├── marketing_roi_analysis.sql
+├── marketing_roi_dashboard.pbix
+├── marketing_roi_dashboard.pdf
+└── dashboard_overview.png
 ```
 
 ## Author
